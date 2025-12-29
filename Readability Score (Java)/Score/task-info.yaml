@@ -1,0 +1,8 @@
+type: edu
+custom_name: Score!
+files:
+  - name: src/readability/Main.java
+    visible: true
+  - name: test/ReadabilityTest.java
+    visible: false
+feedback_link: https://hyperskill.org/projects/39/stages/207/implement#comment

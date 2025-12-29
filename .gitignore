@@ -1,0 +1,6 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Readability Score (Java)/task/build/
+/Readability Score (Java)/task/out/
+/Readability Score (Java)/task/out/production/classes/
